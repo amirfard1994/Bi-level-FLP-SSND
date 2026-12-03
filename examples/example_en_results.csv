@@ -1,0 +1,2 @@
+instance,n_plans,cpu_s,z_opt,attacker_opt,defender_profit,served,services,usage_pct,baseline_profit,baseline_served,baseline_services,baseline_usage_pct,profit_retention_pct,demand_retention_pct,attacker_pessimistic_at_zopt,tie_at_zopt,ll_mip_profit_at_zopt,ll_lp_profit_at_zopt,ll_integrality_gap_pct,file
+hyper_K8_S30_T5_seed3,21,0.19603753089904785,"(1, 0, 0, 0, 0, 0, 0)",215.55049634535877,0.0,0,0,0.0,217.77431165063118,1,1,27.78526866667036,0.0,0.0,215.55049634535877,False,0.0,-0.0,-0.0,examples/example_hyper.json
