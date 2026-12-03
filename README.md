@@ -1,6 +1,3 @@
-# Code for the revision of JRESS-D-26-05395
-
-This code accompanies the revision of *"A Bi-Level Optimization Framework for Resilient Scheduled Service Network Redesign under Targeted Attacks"*. It reproduces the KKT validation in Appendix A.7 of the supplement. It can also run two optional checks on your own P1–P30 instances: the no-attack baseline for every instance, and an optimistic/pessimistic tie check.
 
 Requirements: Python ≥ 3.9, `numpy`, `scipy` (≥ 1.9; HiGHS comes with `scipy.optimize.milp`). To use CPLEX instead of HiGHS, install the CPLEX Python API (`cplex`) and pass `--solver cplex`.
 
